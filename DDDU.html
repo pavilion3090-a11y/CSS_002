@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <title>แบบฟอร์มลงทะเบียน</title>
+    <link href="https://fonts.googleapis.com/css2?family=Sarabun&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header id="main-header">
+        <h1>แบบฟอร์มลงทะเบียน<span class="highlight">สมาชิกใหม่</span></h1>
+        <p>กรุณากรอกข้อมูลในช่องที่มีเครื่องหมาย <span class="required">*</span> ให้ครบถ้วน</p>
+    </header>
+
+    <div class="form-container">
+        <form>
+            <fieldset>
+                <legend>ข้อมูลส่วนตัว</legend>
+
+
+                <div class="form-group">
+                    <label for="fullname">ชื่อ - นามสกุล <span class="required">*</span></label>
+                    <input type="text" id="fullname" name="fullname" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">อีเมล <span class="required">*</span></label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="major">สาขาวิชา</label>
+                    <select id="major" name="major">
+                        <option value="it">เทคโนโลยีสารสนเทศ</option>
+                        <option value="cs">วิทยาการคอมพิวเตอร์</option>
+                        <option value="bc">คอมพิวเตอร์ธุรกิจ</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="address">ที่อยู่</label>
+                    <textarea id="address" name="address" rows="3"></textarea>
+                </div>
+            </fieldset>
+
+            <div>
+                <button type="submit" class="btn-submit">ลงทะเบียน</button>
+                <button type="reset" class="btn-reset">ล้างข้อมูล</button>
+            </div>
+        </form>
+    </div>
+
+    <footer id="main-footer">
+        <p>Task 3 : Form CSS</p>
+    </footer>
+
+</body>
+</html>
